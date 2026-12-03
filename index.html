@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./geo.js" defer></script>
+  <title>Frontend Mentor | Weather app</title>
+
+  
+</head>
+<body>
+
+  <div id = 'top'>
+    <img src="assets/images/logo.svg">
+    <button id="units" type="button" aria-controls="units-panel" aria-expanded="false">
+      <img src="assets/images/icon-units.svg" alt=""> Units
+      <img src="assets/images/icon-dropdown.svg" alt="">
+    </button>
+    <div id="units-panel" hidden>
+      <button id="switch-units" type="button">Switch to Imperial</button>
+      <fieldset>
+        <legend>Temperature</legend>
+
+        <input type="radio" id="celsius" name="temperature" value="celsius" checked>
+        <label for="celsius">Celsius (°C)</label><br>
+        <input type="radio" id="fahrenheit" name="temperature" value="fahrenheit">
+        <label for="fahrenheit">Fahrenheit (°F)</label><br>
+      </fieldset>
+
+      <fieldset>
+        <legend>Wind Speed</legend>
+
+        <input type="radio" id="kmph" name="wind-speed" value="kmh" checked>
+        <label for="kmph">km/h</label><br>
+        <input type="radio" id="mph" name="wind-speed" value="mph">
+        <label for="mph">mph</label><br>
+      </fieldset>
+
+      <fieldset>
+        <legend>Precipitation</legend>
+
+        <input type="radio" id="millimeters" name="precipitation" value="mm" checked>
+        <label for="millimeters">Millimeters (mm)</label><br>
+        <input type="radio" id="inches" name="precipitation" value="inch">
+        <label for="inches">Inches (in)</label>
+      </fieldset>
+    </div>
+  </div>
+  
+
+  
+
+
+<div id="header">
+  <h1>How's the sky looking today?</h1>
+  <!-- <label for="city">Search for a city</label> -->
+</div>
+
+
+<div id="search-box">
+  <input type="search" id="city" name="city" placeholder="Search for a place...">
+  <button id="search" type="button">Search</button>
+</div>
+  
+  
+
+<div id="main-content">
+  <div id="lhs">
+
+    <div id="image-container">
+      <img id="bg-today" src="assets/images/bg-today-large.svg" alt="" aria-hidden="true">
+      <div id="weather-status" class="weather-card__content">
+        <div class="weather-card__place">
+          <h2 id="weather-place"></h2>
+          <p id="weather-date"></p>
+        </div>
+        <div class="weather-card__current">
+          <img id="weather-icon" src="assets/images/icon-sunny.webp" alt="">
+          <p id="weather-temperature"></p>
+          <p id="weather-condition"></p>
+        </div>
+        <p id="weather-message" role="status" aria-live="polite"></p>
+      </div><br><br>
+    </div>
+      <div id="metrics">
+
+        <div class="metric">
+        Feels like
+        <p id="apparentTemparature" ></p>
+        <!-- Insert temperature here -->
+        </div>
+
+        <div  class="metric">
+        Humidity
+        <p id="humidity"></p>
+        <!-- Insert humidity here -->
+        </div>
+
+        <div class="metric">
+        Wind
+        <p id="wind" ></p>
+        <!-- Insert wind here -->   
+        </div>
+
+        <div class="metric">
+        Precipitation
+        <p  id="precipitation" ></p>
+        <!-- Insert precipitation here -->
+        </div>
+
+
+      </div>
+
+
+      <div id="daily-forecast">
+        <h2>Daily forecast</h2>
+        <div id="daily-forecast-list"></div>        
+      </div>
+
+  </div>
+
+  <div id="rhs">
+
+    <div id="forecast-hourly">
+      <h2>Hourly forecast</h2>
+      <select id="dropdown-days">
+        <option> Sunday</option>
+        <option> Monday</option>
+        <option> Tuesday</option>
+        <option> Wednesday</option>
+        <option> Thursday</option>
+        <option> Friday</option>
+        <option> Saturday</option>
+      </select>
+    </div>
+      <div id="hourly-forecaster"></div>
+    </div>
+
+
+  </div>
+
+
+
+
+</div>
+
+
+
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </footer>
+</body>
+</html>
